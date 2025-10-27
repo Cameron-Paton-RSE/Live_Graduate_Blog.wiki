@@ -16,24 +16,14 @@
 # Wiki Page Links 
 
 
-[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki) :book:
+[Past Projects List ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List) :book:
 
-[Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background
-) :memo:
 
 
 [Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page) :scroll:
 
 
-[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)  :factory:
 
-[Web Design Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/WebDesign)  :globe_with_meridians:
-
-[Lib Compare](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Library-Comparisons) 🏚️ :
-
-[GitHub Pages](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/GitHub-Pages-%E2%80%90-Web-Hosting) 🏚️ :
-
-[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home) :house_with_garden:
 
 
 
