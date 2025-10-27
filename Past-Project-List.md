@@ -10,4 +10,6 @@ Unified Training
 
 Basic HMI and PLC Training 
 
+PLC Sim Rig
+
 
