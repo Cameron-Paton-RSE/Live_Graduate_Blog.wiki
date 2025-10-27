@@ -13,8 +13,10 @@
 [Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)
 
 [PLC](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training) :scroll:
+
 [HMI](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training) :scroll:
 
+[Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments) :scroll:
 
 
 
