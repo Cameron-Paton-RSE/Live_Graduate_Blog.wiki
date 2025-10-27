@@ -20,7 +20,7 @@
 
 
 
-[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page) :scroll:
+[Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) :scroll:
 
 
 
