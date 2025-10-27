@@ -1,16 +1,4 @@
 
-***
-
-
-1. Version Control For TIA Portal Functions
-2. Standardisation Across RSE Shared Software 
-3. Documentation and Wiki Pages 
-4. Web Hosted Live Library 
-5. Github integrated Security and Support
-6. Online and Local Repos 
-
-
-
 
 ***
 # Wiki Page Links 
@@ -23,6 +11,10 @@
 [Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) :scroll:
 
 [Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)
+
+[PLC](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training) :scroll:
+[HMI](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training) :scroll:
+
 
 
 
