@@ -6,7 +6,7 @@ Sample Library / Repo Connect to TIA
 
 
 
-Unified Training 
+WinCC Unified Training (Basic -> More Advanced ) 
 
 Basic HMI and PLC Training 
 
