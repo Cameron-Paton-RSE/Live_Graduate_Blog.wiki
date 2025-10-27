@@ -18,6 +18,10 @@
 
 [Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments) :scroll:
 
+[Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training) :scroll:
+
+
+
 
 
 
