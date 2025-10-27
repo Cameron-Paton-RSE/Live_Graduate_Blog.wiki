@@ -22,7 +22,7 @@
 
 [Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) :scroll:
 
-
+[Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)
 
 
 
