@@ -57,7 +57,7 @@ For My projects tha same general set up was used :
 Created Basic Unified Screen to Test Link between Simulated PLC and Unified Runtime.
 
 
-<img width="1228" height="554" alt="image" src="https://github.com/user-attachments/assets/c0890861-5f48-406b-ad66-6efc65a2c03a" />
+<img width="650" height="300" alt="image" src="https://github.com/user-attachments/assets/c0890861-5f48-406b-ad66-6efc65a2c03a" />
 
 
 
@@ -72,7 +72,7 @@ Used PLC Tags with Connection , as well as Internal HMI Tags For Testing :
 Was then Able to Monitor and Modify From The Browser :) 
 
 
-<img width="1496" height="836" alt="image" src="https://github.com/user-attachments/assets/d1dc8fa7-ba39-4b39-af19-80044e6f70a8" />
+<img width="700" height="415" alt="image" src="https://github.com/user-attachments/assets/d1dc8fa7-ba39-4b39-af19-80044e6f70a8" />
 
 
 ---
@@ -93,7 +93,7 @@ Screen Will Display Properly in Runtime , with Interactive Buttons all connected
 
 
 
-<img width="1514" height="802" alt="image" src="https://github.com/user-attachments/assets/583f3378-3eab-43bb-91f8-4a529c684f46" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/583f3378-3eab-43bb-91f8-4a529c684f46" />
 
 
 ---
@@ -109,11 +109,32 @@ These can then be used in the HMI Screen :
 
 
 
-<img width="1069" height="616" alt="image" src="https://github.com/user-attachments/assets/0edb920b-d201-4c69-83c8-b4bdf7440608" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/0edb920b-d201-4c69-83c8-b4bdf7440608" />
+
+---
 
 
-## 🎥 Closer to Real Life  
+## ± Closer to Real Life  
+
 <a name="Closer--resources"></a>  
+
+
+
+#Pneumatic Cylinder Control and HMI Animation 
+
+
+<img width="657" height="365" alt="image" src="https://github.com/user-attachments/assets/8d829eb3-3bf2-4503-8473-e4f59fa2d977" />
+
+
+
+<img width="420" height="225" alt="image" src="https://github.com/user-attachments/assets/27e92442-7be7-48eb-a274-49f6e1452d17" />
+<img width="420" height="225" alt="image" src="https://github.com/user-attachments/assets/41d20205-d869-4fa0-9a0e-c9e1c12fefe5" />
+
+
+
+
+
+
 ---
 
 ## 🎥 Tutorials & Resources  
