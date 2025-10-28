@@ -34,15 +34,52 @@ WinCC Unified is Siemens’ modern HMI platform integrated into TIA Portal. This
 ## 📚 Basic Concepts  
 <a name="basic-concepts"></a>  
 
-- Unified Runtime vs. Classic Runtime  
+ 
 - Screen objects and layout principles  
 - Tag linking and symbolic addressing  
 - Responsive design and device independence  
 
 
+Created Basic Unified Screen to Test Link between Simulated PLC and Unified Runtime.
+
+
+<img width="1228" height="554" alt="image" src="https://github.com/user-attachments/assets/c0890861-5f48-406b-ad66-6efc65a2c03a" />
 
 
 
+Used PLC Tags with Connection , as well as Internal HMI Tags For Testing : 
+
+
+<img width="858" height="313" alt="image" src="https://github.com/user-attachments/assets/388f4ae8-2965-4707-97a8-5fd0a5a08806" />
+
+
+
+
+Was then Able to Monitor and Modify From The Browser :) 
+
+
+<img width="1496" height="836" alt="image" src="https://github.com/user-attachments/assets/d1dc8fa7-ba39-4b39-af19-80044e6f70a8" />
+
+
+---
+
+
+# Navigation Pages for Unified 
+
+Created Navigation Template to Be Used for My Projects , that makes use of Screen Objects to aid in Navigating to different content pages whilst still having consistent header and nav bar. 
+
+<img width="373" height="292" alt="image" src="https://github.com/user-attachments/assets/c556d045-74cd-4e8f-8ace-105d8c631d47" />
+
+
+
+<img width="789" height="544" alt="image" src="https://github.com/user-attachments/assets/6a762e09-fc74-4f9b-9a3e-5c2ab226910b" />
+
+
+Screen Will Display Properly in Runtime , with Interactive Buttons all connected to PLC Simulation. 
+
+
+
+<img width="1514" height="802" alt="image" src="https://github.com/user-attachments/assets/583f3378-3eab-43bb-91f8-4a529c684f46" />
 
 
 ---
@@ -53,6 +90,7 @@ WinCC Unified is Siemens’ modern HMI platform integrated into TIA Portal. This
 - YouTube Series: *WinCC Unified Basics to Advanced*  
 - Siemens Documentation & Examples  
 - GitHub Demo Projects  
+- YouTube Tutorials for Unified First Steps
 - Internal RSE Training Materials  
 
 ---
@@ -67,9 +105,15 @@ WinCC Unified is Siemens’ modern HMI platform integrated into TIA Portal. This
 ---
 
 ## 🧩 Challenges & Fixes  
-<a name="challenges--fixes"></a>  
+<a name="challenges--fixes"></a> 
+ 
 - Runtime simulation issues  
 - Tag mapping errors  
 - Screen scaling across devices  
-- Troubleshooting dynamic visibility  
+- Troubleshooting dynamic visibility 
+
+-PC/PG Interface 
+-Unified Configuration Tool 
+-Runtime Manager 
+ 
 
