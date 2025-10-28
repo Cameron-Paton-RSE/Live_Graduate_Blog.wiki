@@ -1,26 +1,30 @@
 
 
 ***
-# Wiki Page Links 
+# 📚 Wiki Page Links  
+
+Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different sections of your journey, training, and technical development.
+
+---------------------
 
 
-[Past Projects List ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List) :book:
+## 🚀 Navigation Hub  
 
+[Past Projects List ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List) 📘
 
+[Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) 🏡
 
-[Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) :scroll:
+[Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)📦
 
-[Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)
+[PLC](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training) ⚙️
 
-[PLC](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training) :scroll:
+[HMI](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training) 🖥️
 
-[HMI](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training) :scroll:
+[Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments) 📊
 
-[Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments) :scroll:
+[Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training) 🧗🌐
 
-[Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training) :scroll:
-
-[Past Sites](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-%E2%80%90-Learn-and-Understand) :scroll:
+[Past Sites](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-%E2%80%90-Learn-and-Understand) 📍
 
 
 
