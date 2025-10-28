@@ -21,13 +21,25 @@
 
 
 
-
-- Tutorials & Resources  
-- [Hands-On Projects 
-- [Challenges & Fixes](#challengesons & Next Steps](#reflectionstroduction)
   
+---
+
+
+## Introduction to WinCC Unified 
 <a name="introduction"></a>  
+
+
 WinCC Unified is Siemens’ modern HMI platform integrated into TIA Portal. This page documents my journey learning how to design, simulate, and deploy Unified HMIs for industrial applications.
+
+
+The General Set Up for Unified is a PLC Connected to Unified Application. 
+For My projects tha same general set up was used : 
+
+<img width="459" height="179" alt="image" src="https://github.com/user-attachments/assets/ffddc32f-e752-40bb-ac3b-7b6c38c45b80" />
+
+
+
+
 
 ---
 
