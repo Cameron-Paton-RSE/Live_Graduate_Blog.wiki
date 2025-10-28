@@ -95,6 +95,23 @@ Screen Will Display Properly in Runtime , with Interactive Buttons all connected
 
 
 ---
+# Counters ( Up and Down ) & Animation (Tank Fill and Conveyor Move)  
+
+
+<img width="324" height="549" alt="image" src="https://github.com/user-attachments/assets/ef87589a-2faa-4ed8-b77d-f488702e2347" />
+
+
+
+
+These can then be used in the HMI Screen : 
+
+
+
+<img width="1069" height="616" alt="image" src="https://github.com/user-attachments/assets/0edb920b-d201-4c69-83c8-b4bdf7440608" />
+
+
+
+---
 
 ## 🎥 Tutorials & Resources  
 <a name="tutorials--resources"></a>  
