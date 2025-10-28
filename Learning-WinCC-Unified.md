@@ -16,6 +16,8 @@
 
 [Challenges and Fixes   ](#challenges--fixes) :heavy_plus_sign:
 
+[Real World Similar Projects   ](#Closer--resources) :heavy_plus_sign:
+
 
 
 
@@ -110,7 +112,8 @@ These can then be used in the HMI Screen :
 <img width="1069" height="616" alt="image" src="https://github.com/user-attachments/assets/0edb920b-d201-4c69-83c8-b4bdf7440608" />
 
 
-
+## 🎥 Closer to Real Life  
+<a name="Closer--resources"></a>  
 ---
 
 ## 🎥 Tutorials & Resources  
