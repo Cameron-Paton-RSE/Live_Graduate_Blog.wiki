@@ -36,8 +36,23 @@ Developed familiarity with Siemens PLC architecture and the TIA Portal environme
 <img width="805" height="609" alt="image" src="https://github.com/user-attachments/assets/1862a4c0-940e-46b7-a9a3-40cae10af951" />
 
 
+***
 
+## 🔧 Analogue Input Simulation
+**Date:** October 2025
+**Tools Used:** Siemens S7-1500, TIA Portal
+**Summary:**  
+Simulates what a real world sensor might behave like from PLC Sim and HMI Unified 
 
+**Key Features:**  
+- Real Inputs
+- Scale and Norm
+- Ladder logic programming in TIA Portal
+
+**Learning Outcome:**  
+Developed familiarity with Siemens PLC architecture and the TIA Portal environment
+
+<img width="1058" height="712" alt="image" src="https://github.com/user-attachments/assets/731c8530-6352-4862-8394-d956189af7a3" />
 
 ***
 
@@ -67,6 +82,12 @@ Gained hands-on experience with latch logic, edge detection, and timer-based seq
 
 https://youtu.be/KLOcX_IhFYM
 
+***
+
+*Second Attempt Bottle Fill - Bit Shift * 
+
+
+<img width="1108" height="624" alt="image" src="https://github.com/user-attachments/assets/67fe19bf-875f-4fa6-8f7a-fe28d47cda05" />
 
 ***
 
