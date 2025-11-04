@@ -112,6 +112,19 @@ General fault conditions
 <img width="751" height="567" alt="image" src="https://github.com/user-attachments/assets/3e8b1bbf-7d58-4404-b452-6e60dbe115cb" />
 
 ***
+# Potential Problems -
+
+Some faceplates work in WinCC Advanced but not in WinCC Unified V19 because Unified uses a web-based runtime with different technologies (like HTML5 and JavaScript), and doesn't support certain legacy features such as VBScript, ActiveX controls, or older UI elements.
+
+
+Compatibility issues often require redesigning faceplates using Unified’s native tools.
+For this project a custom faceplate was used to visualise the valve. 
+
+PLC / HMI Tags are used directly in the SCADA to Read and Write Values for the Control Valve. 
+
+
+***
+
 
 # Basic Example –
 
@@ -119,6 +132,11 @@ A Simple Version of the function was recreated and tested on a small scale proje
 
 Looked through Old Teangue Project to see how it pieced together and attempted to rebuild on simple Project. 
 
+
+<img width="752" height="386" alt="image" src="https://github.com/user-attachments/assets/6b938095-91a2-4491-806c-806c8b0ecb43" />
+
+
+<img width="833" height="420" alt="image" src="https://github.com/user-attachments/assets/b302b69a-49ae-4e65-82a8-8cba8c8b0d12" />
 
 
 ***
