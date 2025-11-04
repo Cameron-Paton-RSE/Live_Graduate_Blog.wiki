@@ -31,6 +31,7 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 [2WayValve](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/2WayValve) 💧🔄🔧⚙️
 
+[Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures) 🐀🐀🐀
 
 
 ***
