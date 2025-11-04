@@ -155,6 +155,8 @@ We Need .....
  
 •	 Manual Select Number of Retries Allowed
 
+If Valve Fails to Open or Close , Should reset its position to either fully closed or open before trying again. 
+
 
 How Might this Be Achieved ? 
 
