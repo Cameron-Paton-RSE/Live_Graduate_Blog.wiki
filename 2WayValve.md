@@ -53,7 +53,7 @@ Supports latch output and remote manual/AFPC output.
 
 ---
 
-**Alarm Structure**
+🚨 **Alarm Structure** 🚨
 
 The block supports three groups of alarms:
 
@@ -147,4 +147,22 @@ Looked through Old Teangue Project to see how it pieced together and attempted t
 
 <a name="Evaluate_Section"></a>
 
+## How Can We Add Desired Functionality ? 
+
+We Need .....
+
+•	Enable Retries on Failed to Open / Close
+ 
+•	 Manual Select Number of Retries Allowed
+
+
+How Might this Be Achieved ? 
+
+* Maybe Have A Trigger Value  ( ie, Number_Of_Retries ) 
+
+* Current Number of Retries ( Current_Attempts ) 
+
+* When FTC or FTO Increase Current_Attempts by One and Restart the FTC or FTO Timer. 
+
+* Upon Successful Open or Close , Stop Timers and Reset Attempts . 
 
