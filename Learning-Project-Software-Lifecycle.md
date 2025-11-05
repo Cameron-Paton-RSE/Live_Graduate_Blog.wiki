@@ -2,16 +2,16 @@
 
 ## Internal Navigation
 
-[Badentinan ](#Comparelib_Section) :heavy_plus_sign:
+[Client Receive ](#Comparelib_Section) :heavy_plus_sign:
 
-[Camisky  ](#Compare_Section) :heavy_plus_sign:
+[Client Confirmed  ](#Compare_Section) :heavy_plus_sign:
 
-[Carron Valley  ](#Evaluate_Section) :heavy_plus_sign:
+[Software Development  ](#Evaluate_Section) :heavy_plus_sign:
 ***
 
 
 
-# Badentinan
+# Received From Client 
 <a name="Comparelib_Section"></a>
 
 
@@ -20,7 +20,7 @@
 
 ***
 
-# Camisky
+# After Initial Client Confirmation 
 
 <a name="Compare_Section"></a>
 
@@ -36,7 +36,7 @@
 
 
 
-# Carron Valley 
+#Software Development 
 
 <a name="Evaluate_Section"></a>
 
