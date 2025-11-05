@@ -209,6 +209,13 @@ Can now Reset the Accumulated Value whilst the timer is mid run , lets us still 
 
 ***
 
+<img width="531" height="441" alt="image" src="https://github.com/user-attachments/assets/150f6b45-c914-4665-833b-a68f9d030895" />
+
+<img width="1205" height="741" alt="image" src="https://github.com/user-attachments/assets/36b183d7-3163-4cf8-8d80-990738334a39" />
+
+
+***
+
 
 
 
