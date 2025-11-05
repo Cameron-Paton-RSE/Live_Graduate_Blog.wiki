@@ -142,7 +142,21 @@ Looked through Old Teangue Project to see how it pieced together and attempted t
 
 ***
 
+After Initial Testing this version did not perform as it should have. A second attempt was made using the 2 Way Valve. 
 
+
+<img width="820" height="391" alt="image" src="https://github.com/user-attachments/assets/79f6c7dc-a379-4c06-ab0b-d9fbe8f5ad04" />
+
+This version performed as expected an conditions were tested.... 
+
+
+
+<img width="875" height="633" alt="image" src="https://github.com/user-attachments/assets/157fc793-9903-4429-8ac4-8895994e243c" />
+
+
+
+
+***
 
 # Adding Functionality  
 
@@ -161,6 +175,8 @@ If Valve Fails to Open or Close , Should reset its position to either fully clos
 
 How Might this Be Achieved ? 
 
+
+
 * Maybe Have A Trigger Value  ( ie, Number_Of_Retries ) 
 
 * Current Number of Retries ( Current_Attempts ) 
@@ -169,3 +185,27 @@ How Might this Be Achieved ?
 
 * Upon Successful Open or Close , Stop Timers and Reset Attempts . 
 
+
+
+
+***
+
+# Timer Block Edit
+
+<img width="445" height="271" alt="image" src="https://github.com/user-attachments/assets/c0bb0ea5-71b2-43a4-9414-c83608fa463d" />
+
+Current timer doesnt have any reset functionality so the first step is to add networks to allow for reset on accumulated counter time. 
+
+
+<img width="535" height="255" alt="image" src="https://github.com/user-attachments/assets/5f630a2e-0733-49fe-8b51-f2a2f77f8fb5" />
+
+This now allows the user to reset the accumulated time from a Bool input. This will be important later as this will be triggered by logic for attempt checking. 
+
+Can now Reset the Accumulated Value whilst the timer is mid run , lets us still use the timer_DN at the end. 
+
+
+***
+
+Now need conditions for the reset and a counter for retries. 
+
+For Testing will set a deliberate block that I can toggle. ( simulate error in valve control ) 
