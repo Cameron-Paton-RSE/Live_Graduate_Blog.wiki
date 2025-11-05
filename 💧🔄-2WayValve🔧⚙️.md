@@ -145,9 +145,10 @@ Looked through Old Teangue Project to see how it pieced together and attempted t
 After Initial Testing this version did not perform as it should have. A second attempt was made using the 2 Way Valve. 
 
 
-<img width="820" height="391" alt="image" src="https://github.com/user-attachments/assets/79f6c7dc-a379-4c06-ab0b-d9fbe8f5ad04" />
+<img width="1183" height="600" alt="image" src="https://github.com/user-attachments/assets/f5bf53be-31fb-4d03-a75d-49f628f54a3d" />
 
-This version performed as expected an conditions were tested.... 
+
+This version performed as expected and conditions were tested.... 
 
 
 
