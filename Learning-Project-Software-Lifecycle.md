@@ -7,6 +7,9 @@
 [Client Confirmed  ](#Compare_Section) :heavy_plus_sign:
 
 [Software Development  ](#Evaluate_Section) :heavy_plus_sign:
+
+[Testing Stage ](#Evaluate2_Section) :heavy_plus_sign:
+
 ***
 
 
@@ -36,8 +39,16 @@
 
 
 
-#Software Development 
+# Software Development 
 
 <a name="Evaluate_Section"></a>
+
+***
+
+
+
+# Testing Stages 
+
+<a name="Evaluate2_Section"></a>
 
 
