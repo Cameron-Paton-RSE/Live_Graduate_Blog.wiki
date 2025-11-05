@@ -140,6 +140,8 @@ Looked through Old Teangue Project to see how it pieced together and attempted t
 
 <img width="1211" height="731" alt="image" src="https://github.com/user-attachments/assets/cf5e55ef-4e72-47cd-be4a-5c0db9dfe947" />
 
+This version was unsuccesful in working without the need for manually checking the values in each DB , so a second attempt was made to improve usability and to aid in my personal understanding , as this seems to be one of the more commonly required RSE blocks. 
+
 ***
 
 After Initial Testing this version did not perform as it should have. A second attempt was made using the 2 Way Valve. 
@@ -203,6 +205,11 @@ Current timer doesnt have any reset functionality so the first step is to add ne
 This now allows the user to reset the accumulated time from a Bool input. This will be important later as this will be triggered by logic for attempt checking. 
 
 Can now Reset the Accumulated Value whilst the timer is mid run , lets us still use the timer_DN at the end. 
+
+
+***
+
+
 
 
 ***
