@@ -26,6 +26,10 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 [Past Sites](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-%E2%80%90-Learn-and-Understand) 📍
 
+[Stages of Purification](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Water-Purification) 📍
+
+
+
 
 [WinCC Unified](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-WinCC-Unified) 🌐
 
