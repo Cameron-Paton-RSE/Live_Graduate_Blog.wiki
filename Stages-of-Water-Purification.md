@@ -89,7 +89,6 @@ Software Naming :
 
 
 # Flocculation
-
 <a name="Evaluate2_Section"></a>
 
 
@@ -99,34 +98,29 @@ Software Naming :
 
 
 # Sedimentation / Clarification  
-
 <a name="Evaluate3_Section"></a>
 
 
 ***
 
 # Filtration
-
-<a name="Evaluate4_Section"> </a
+<a name="Evaluate4_Section"></a
 
 
 
 ***
 
 # Disinfection 
-
-<a name="Evaluate5_Section"> </a
+<a name="Evaluate5_Section"></a
 
 
 ***
 
 # pH Correction 
-
-<a name="Evaluate6_Section"> </a
+<a name="Evaluate6_Section"></a
 
 
 ***
 
 # Storage and Distribution 
-
-<a name="Evaluate7_Section"> </a
+<a name="Evaluate7_Section"></a
