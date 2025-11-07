@@ -216,8 +216,11 @@ Can now Reset the Accumulated Value whilst the timer is mid run , lets us still 
 
 ***
 
+# Why Isnt This Suitable ? 
 
+Editing the Standard SW Timer would mean that every other time the timer is called , now the inputs and outputs to the block would be changed so it might break existing blocks. 
 
+Instead a different approach is needed. 
 
 ***
 
