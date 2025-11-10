@@ -448,7 +448,7 @@ Tiny clumps called microflocs begin to form.
 These will grow larger during the next stage: flocculation.
 
 
-**Key Considerations for Coagulation **
+**Key Considerations for Coagulation**
 
 Precise dosing is critical (measured in mg/L).
 
@@ -507,9 +507,10 @@ Improve settling performance
 
 
 
-⏱️** Time**
+**⏱️Time**
 
 Typically 15–30 minutes of gentle agitation is required for optimal floc growth.
+
 
 
 
@@ -537,33 +538,442 @@ Well-formed flocs:
 
 
 
-
-
 ***
-
 
 
 # Sedimentation / Clarification  
 <a name="Evaluate3_Section"></a>
 
 
+
+**Purpose:**
+
+To remove the majority of suspended solids from water before filtration, improving efficiency and reducing operational costs.
+
+
+**How Sedimentation Works**
+
+
+<img width="806" height="365" alt="image" src="https://github.com/user-attachments/assets/460b112a-f505-405c-a8ed-e1f66a1b226a" />
+
+
+
+After coagulation and flocculation:
+
+Flocs form a suspended mass called a sludge blanket.
+
+Water flows slowly through settling tanks or clarifiers, allowing flocs to settle under gravity.
+
+Clarified water moves on to filtration, while sludge is removed periodically.
+
+
+***
+
+
+**Settling Tanks (Clarifiers)**
+
+* Water enters large tanks designed for slow flow.
+
+* Flocs settle to the bottom as sludge.
+
+* Clarified water exits from the top or outlet zone.
+
+
+
+
+_Inlet Zone:_ Distributes water evenly to avoid turbulence.
+
+_Settling Zone:_ Calm area where gravity acts on flocs.
+
+_Outlet Zone:_ Collects clarified water without disturbing settled sludge.
+
+
+***
+
+**Sludge Removal**
+
+Mechanical scrapers or suction systems remove settled sludge.
+
+Sludge is sent for disposal or further treatment.
+
+
+
+<img width="997" height="437" alt="image" src="https://github.com/user-attachments/assets/eafeb210-1ae6-45ee-a960-1359fb025981" />
+
+
+**Benefits of Sedimentation**
+
+1. Extends filter lifespan and reduces backwashing frequency
+
+2. Improves overall treatment efficiency
+
+3. Reduces chemical demand downstream
+
+4. Enhances disinfection effectiveness
+
+5. Supports compliance with UK Drinking Water Quality Regulations
+
+
 ***
 
 # Filtration
-<a name="Evaluate4_Section"></a
+<a name="Evaluate4_Section"></a>
+
+**Purpose**
+
+To remove remaining fine particles, microorganisms, and some dissolved substances after sedimentation, ensuring water is clear and safe for disinfection.
+
+
+## How Filtration Works
+
+
+Water passes through rapid gravity filters, which typically consist of:
+
+> Layers of sand
+
+> Sometimes granular activated carbon (GAC)
+
+
+
+These filters:
+
+*  Trap suspended solids
+
+*  Adsorb organic compounds
+
+
+**Key Functions Include ....**
+
+
+
+**🧊 Remove Suspended Solids**
+
+After sedimentation, some fine particles and flocs remain.
+
+Filtration captures these to achieve very low turbidity.
+
+
+
+
+**🦠 Remove Microorganisms**
+
+Filters trap:
+
+* Bacteria
+
+* Protozoa (e.g., Cryptosporidium)
+
+* Other pathogens
+
+
+Essential for meeting UK Drinking Water Quality Regulations.
+
+
+
+
+**👁️ Improve Water Clarity**
+
+
+
+Ensures water is visually clear
+
+Prepares water for effective disinfection
+
+
+
+
+***
+
+**Rapid Gravity Filters (RGF):**
+
+Most common in UK plants.
+
+Water flows downward through layers of sand (and sometimes granular activated carbon).
+
+Particles are trapped in the filter bed.
+
+Filters are periodically cleaned by backwashing (water and air pumped upward to remove trapped solids).
+
+
+<img width="942" height="318" alt="image" src="https://github.com/user-attachments/assets/21ea6634-d410-4abf-b1e1-3527a0700a43" />
+
+
+
+**Granular Activated Carbon (GAC):**
+
+
+Sometimes used as a layer or separate filter.
+
+Adsorbs organic compounds, pesticides, and taste/odour compounds.
+
+
+<img width="553" height="369" alt="image" src="https://github.com/user-attachments/assets/2c92bf78-fb95-4b4e-8d0a-c76dcc0a9116" />
+
+
+
+**Slow Sand Filters:**
+
+Used in smaller plants or for high-quality source water.
+
+Biological layer (schmutzdecke) helps remove pathogens.
+
+
+<img width="1013" height="429" alt="image" src="https://github.com/user-attachments/assets/2a3f1a1f-14e7-4f88-9584-e3d20fdf2000" />
+
+
+***
+
+## Membrane Filtration
+
+
+Membrane filtration is an advanced water treatment process that uses semi-permeable membranes to physically remove contaminants.
+
+
+It acts as a barrier against:
+
+* Microorganisms (bacteria, protozoa, viruses)
+
+* Suspended solids
+
+* Natural organic matter
+
+* Some dissolved substances
+
+
+UK regulations require robust barriers against pathogens like Cryptosporidium.
+
+Membranes provide a physical barrier, unlike chemical disinfection which may not kill all protozoa.
+
+
+
+Membrane types commonly used:
+
+
+<img width="898" height="359" alt="image" src="https://github.com/user-attachments/assets/0c9a5e23-8320-448d-a908-d8301c9577f5" />
+
+
+
+
+1. Microfiltration (MF): Removes particles >0.1 µm.
+
+2. Ultrafiltration (UF): Removes particles >0.01 µm, including Cryptosporidium.
+
+3. Nanofiltration (NF): Removes small organics and some salts.
+
+4. Reverse Osmosis (RO): Removes dissolved salts and most contaminants.
+
+
+
+
+<img width="921" height="468" alt="image" src="https://github.com/user-attachments/assets/40e8188b-8c8a-46b1-9fde-d28d44e9ff36" />
+
+
+**Benefits of Membrane Filtration**
+
+Improves water quality by removing turbidity and organic matter
+
+Reduces disinfection by-products
+
+Essential for upland waters with variable quality
+
+Supports compliance with Drinking Water Inspectorate (DWI) standards
+
+
+
 
 
 
 ***
 
 # Disinfection 
-<a name="Evaluate5_Section"></a
+<a name="Evaluate5_Section"></a>
+
+**Purpose**
+
+
+To kill or inactivate pathogens (bacteria, viruses, protozoa) and ensure water remains safe throughout the distribution system.
+
+
+**How Disinfection Works**
+
+
+Chlorine (Cl₂) or chlorine dioxide is added to destroy microorganisms.
+
+A residual disinfectant level is maintained in the distribution network to prevent recontamination.
+
+
+
+**🧪 Common Disinfectants**
+
+* Chlorine (Cl₂)
+
+* Sodium hypochlorite (NaOCl)
+
+* Chlorine dioxide (ClO₂)
+
+* UV light (used in some systems for additional protection)
+
+**📐 Dose Control Factors**
+
+* Raw water quality
+* Contact time (CT value)
+
+* Temperature
+* pH
+
+
+<img width="447" height="225" alt="image" src="https://github.com/user-attachments/assets/46db1bbd-9a2e-4c80-a000-156c4c64f61d" />
+
+
+Effective against most pathogens
+
+Maintains a residual disinfectant in pipes for ongoing protection
+
+Supports compliance with UK Drinking Water Quality Regulations
 
 
 ***
 
+## Chloramination
+
+<img width="540" height="343" alt="image" src="https://github.com/user-attachments/assets/2f284af1-1629-4611-8a6a-dd0d670932df" />
+
+
+Scottish Water also uses chloramination (adding ammonia to chlorine) in some supplies for longer-lasting disinfection.
+
+Its Purpose is to provide a longer-lasting disinfectant residual than free chlorine and reduce the formation of disinfection by-products (DBPs) such as trihalomethanes (THMs).
+
+
+**How Chloramination Works**
+
+Ammonia is added after chlorination to form chloramines.
+
+Monochloramine is the preferred form due to its stability and effectiveness.
+
+
+
+<img width="766" height="214" alt="image" src="https://github.com/user-attachments/assets/6b58b314-dada-415d-8283-be469029f060" />
+
+
+**Properties of Chloramines**
+
+* Less reactive than chlorine
+
+* Persist longer in the distribution network
+
+* Produce fewer DBPs
+
+
+
+
+Scottish Water uses real-time sensors and SCADA systems to monitor:
+
+Chlorine residual
+Ammonia dosing
+pH and temperature
+
+This ensures compliance with the UK Water Supply (Water Quality) Regulations.
+
+***
+
 # pH Correction 
-<a name="Evaluate6_Section"></a
+<a name="Evaluate6_Section"></a>
+
+
+**Purpose**
+
+To prevent corrosion, maintain stable water chemistry, and ensure compliance with drinking water standards.
+
+
+
+<img width="740" height="415" alt="image" src="https://github.com/user-attachments/assets/37c32ce9-e2ff-4bd6-9ca7-82f01ab92d4a" />
+
+
+
+**Why pH Correction Is Needed**
+
+
+
+🧱 Prevent Pipe Corrosion
+
+Low pH (acidic water) can corrode metal pipes, releasing:
+
+* Iron
+
+* Copper
+
+* Lead
+
+
+High pH (alkaline water) can cause scaling, reducing system efficiency.
+
+🧪 Optimise Treatment Processes
+
+Coagulation works best within a pH range of 6.0–7.5.
+
+Chlorine disinfection is more effective at slightly lower pH.
+
+📏 Ensure Regulatory Compliance
+
+UK Drinking Water Regulations require pH to be between 6.5 and 9.5 at consumers’ taps.
+
+
+
+
+**How Can it Be Done ? **
+
+
+**Lime Dosing (Calcium Hydroxide)**
+
+Raises pH and adds alkalinity to stabilize water.
+
+<img width="625" height="419" alt="image" src="https://github.com/user-attachments/assets/ec2c34fa-de47-40cb-9740-684a3c551ac0" />
+
+
+**Sodium Hydroxide**
+
+Used when rapid pH adjustment is needed.
+
+
+**Carbon Dioxide**
+
+Sometimes added to lower pH if water is too alkaline.
+
+
+**Orthophosphate**
+
+
+Added for lead control by forming a protective film inside pipes.
+
+<img width="573" height="339" alt="image" src="https://github.com/user-attachments/assets/be9600c8-7d45-4894-bb4a-536cf14d2c85" />
+
+
+**Blending**
+
+Mixing treated water with other sources to achieve balanced chemistry.
+
+
+
+
+Scottish Water uses automated dosing systems linked to online pH sensors.
+
+
+pH correction typically occurs:
+
+* After filtration
+
+* Before disinfection
+
+* But adjustments may also be made earlier to improve coagulation efficiency
+
+
+**Benefits**
+
+Protects infrastructure and reduces maintenance costs
+
+Improves water stability and taste
+
+Ensures compliance with Drinking Water Inspectorate (DWI) standards
 
 
 ***
