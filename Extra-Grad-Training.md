@@ -10,7 +10,7 @@
 
 [Next Steps  ](#Evaluate2_Section) :heavy_plus_sign:
 
-[Bonus Notes and Advice   ](#Evaluate3_Section) :heavy_plus_sign:
+[Grad Notes and Advice   ](#Evaluate3_Section) :heavy_plus_sign:
 ***
 
 
@@ -48,6 +48,69 @@ Developed stronger teamwork and problem-solving skills in a high-pressure outdoo
 
 
 ***
+
+
+
+***
+
+
+# Grad Launch- Wall of Useful Quotes and Notes  
+
+<a name="Evaluate3_Section"></a>
+
+
+###  RSE Desired Values 
+
+Entrepreneurial - 
+
+* Optimistic 
+* Resilient 
+* Action Oriented 
+* Adventurous 
+
+Servant Hearted -
+
+* Kind
+* Patient
+* Humble
+* Graceful 
+
+
+***
+
+### Pillars of Success 
+
+
+
+**Technology Rich**
+
+* Data Enabled & Modular 
+
+**Product Led**
+
+* Accessibility of Tech , Reduce Lead Times 
+
+**Solutions Mindset**
+
+* Delivery Focused , Service Based Mindsets 
+
+**Sustainable Focus**
+
+* Greener Options 
+
+***
+
+### Wall of Quotes 
+
+
+<img width="544" height="655" alt="image" src="https://github.com/user-attachments/assets/85b58a44-cc09-4f1f-a9fa-bf88e2196275" />
+
+
+
+
+
+***
+
 
 # Online Training   
 
@@ -139,11 +202,10 @@ Gained confidence in using Git for version control and GitHub for collaboration.
 # Next Steps 
 <a name="Evaluate2_Section"></a>
 
-***
 
 
 
-# Bonus - Wall of Useful Quotes and Notes  
 
-<a name="Evaluate3_Section"></a>
+
+
 
