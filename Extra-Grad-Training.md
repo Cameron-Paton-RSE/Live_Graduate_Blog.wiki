@@ -9,6 +9,8 @@
 [Individual Training ](#Evaluate_Section) :heavy_plus_sign:
 
 [Next Steps  ](#Evaluate2_Section) :heavy_plus_sign:
+
+[Bonus Notes and Advice   ](#Evaluate3_Section) :heavy_plus_sign:
 ***
 
 
@@ -137,5 +139,11 @@ Gained confidence in using Git for version control and GitHub for collaboration.
 # Next Steps 
 <a name="Evaluate2_Section"></a>
 
+***
 
+
+
+# Bonus - Wall of Useful Quotes and Notes  
+
+<a name="Evaluate3_Section"></a>
 
