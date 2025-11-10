@@ -953,6 +953,7 @@ Added for lead control by forming a protective film inside pipes.
 Mixing treated water with other sources to achieve balanced chemistry.
 
 
+***
 
 
 Scottish Water uses automated dosing systems linked to online pH sensors.
@@ -979,4 +980,112 @@ Ensures compliance with Drinking Water Inspectorate (DWI) standards
 ***
 
 # Storage and Distribution 
-<a name="Evaluate7_Section"></a
+
+<a name="Evaluate7_Section"></a>
+
+
+
+**Purpose**
+
+
+To ensure treated water is available to meet demand, maintain pressure in the network, and allow time for disinfection to take effect.
+
+
+**How It Works**
+
+Water is stored in clear water tanks after treatment.
+
+It is then pumped into the distribution network under controlled pressure.
+
+
+
+
+
+**Key Functions of Storage and Distribution**
+
+
+🏭 Maintain Supply & Pressure
+
+* Storage ensures enough treated water is available to meet peak demand.
+
+* Helps maintain consistent pressure throughout the network.
+
+
+
+
+⏱️ Provide Contact Time for Disinfection
+
+* Disinfectants like chlorine or chloramine need time to fully inactivate pathogens.
+
+* Storage tanks provide this contact time before water enters the distribution system.
+
+
+
+
+🧯 Act as a Buffer
+
+* Protects against short-term interruptions in treatment or power outages.
+
+* Balances fluctuations in demand, ensuring reliability.
+
+
+***
+
+**Clear Water Tanks (CWTs)**
+
+Large covered reservoirs at the treatment works store disinfected water.
+
+Designed to prevent contamination (sealed, monitored for hygiene).
+
+<img width="365" height="365" alt="image" src="https://github.com/user-attachments/assets/4a75a531-a5d6-4c75-9500-a6574ecc448b" />
+
+
+
+**Service Reservoirs**
+
+Located throughout the network to maintain pressure and supply.
+
+Often on high ground for gravity-fed distribution.
+
+<img width="398" height="530" alt="image" src="https://github.com/user-attachments/assets/31f57a72-7ee5-4c24-ad51-fc91d36fd492" />
+
+
+**Pumping Stations**
+
+Used where gravity alone cannot maintain pressure.
+
+Equipped with variable-speed pumps for efficiency.
+
+<img width="737" height="415" alt="image" src="https://github.com/user-attachments/assets/ecde8cc1-7751-49a2-a902-50254e8878f5" />
+
+
+**Monitoring and Control**
+
+SCADA systems track:
+
+•	Water levels
+
+•	Chlorine residuals
+
+•	Flow rates
+
+•	Automated valves and pumps adjust to demand.
+
+
+Scottish Water uses zoned distribution networks with multiple service reservoirs.
+
+Chloramine is often used in large networks for long-lasting residual protection.
+
+Continuous sampling ensures compliance with UK Water Supply (Water Quality) Regulations.
+
+
+***
+# General System Flow 
+
+
+
+<img width="1011" height="674" alt="image" src="https://github.com/user-attachments/assets/28df1dfc-1a50-42d7-a4b1-24dbcbda3bc8" />
+
+
+
+***
