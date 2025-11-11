@@ -231,6 +231,33 @@ For Testing will set a deliberate block that I can toggle. ( simulate error in v
 
 ***
 
+## Changes to Networks ( First Pass )  
+
+**Valve Alarm Changes**
+
+
+<img width="941" height="463" alt="image" src="https://github.com/user-attachments/assets/cd9e3980-b749-429d-954f-a91e3d490467" />
+
+<img width="939" height="175" alt="image" src="https://github.com/user-attachments/assets/87ec2f09-d891-4b63-a939-614754b0f441" />
+
+<img width="1062" height="291" alt="image" src="https://github.com/user-attachments/assets/df07dbc2-f311-4236-a985-acb3ff050977" />
+
+
+
+
+**2WayValve_WithSim Changes**
+
+<img width="1038" height="164" alt="image" src="https://github.com/user-attachments/assets/6d071d5c-4af9-46ea-b98f-0e5beea7d859" />
+
+
+<img width="1062" height="495" alt="image" src="https://github.com/user-attachments/assets/17eecf19-1213-490c-9211-db809737cba1" />
+
+
+
+
+
+***
+
 ## Changes to Blocks 
 
 
@@ -289,6 +316,10 @@ Build From the SW Standard Blocks , So Basic Functionality should still work as 
 Valve locked Triggers on correct Conditions ( FTC AND FTO . Or When Retries = Allowed Attempts ) 
 
 Can Set Allowed Number of Retries / Can Enable and Disable Retries
+
+
+***
+
 
 ### What Doesn't Work 
 
