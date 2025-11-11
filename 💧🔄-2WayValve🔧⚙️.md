@@ -227,3 +227,75 @@ Instead a different approach is needed.
 Now need conditions for the reset and a counter for retries. 
 
 For Testing will set a deliberate block that I can toggle. ( simulate error in valve control ) 
+
+
+***
+
+## Changes to Blocks 
+
+
+**Valve Alarm Changes**
+
+* Valve_Lockout Bool added , Triggers When Retries Match Retry Attempts. Remains On Until Global Reset . Triggers Also When both FTC/FTO Active
+
+
+
+<img width="585" height="228" alt="image" src="https://github.com/user-attachments/assets/d251176f-8ba5-4f47-ab6d-a5760aa21bbe" />
+
+
+
+
+* Added Retry_Enable , As a Toggle Bool ( For Testing ) 
+
+<img width="167" height="226" alt="image" src="https://github.com/user-attachments/assets/6ab48338-7ad2-4578-8db6-bdb0b0235640" />
+
+
+
+
+
+**2WayValve_WithSim Changes**
+
+* Added the Opn and Cls CMD Bools to the Output of the block , This is so that i Can track when these Pulses are sent on the HMI. 
+
+
+<img width="171" height="310" alt="image" src="https://github.com/user-attachments/assets/17092b87-34bd-4916-b181-c4eba6a4e55a" />
+
+
+
+
+**Global_DB**
+
+Tags Added for Control ( Outside of the Standard Blocks ) 
+
+* Toggle_Enable
+* Toggle_POS_Enable
+* Toggle_Open
+* Valve_Locked
+
+<img width="202" height="180" alt="image" src="https://github.com/user-attachments/assets/15537887-8e17-4e18-8963-23c31768b816" />
+
+
+***
+
+<img width="1159" height="609" alt="image" src="https://github.com/user-attachments/assets/08fa02c4-ef47-41e1-9799-3ebf7ad7edf4" />
+
+
+
+
+### What Works 
+
+Build From the SW Standard Blocks , So Basic Functionality should still work as expected. 
+
+Valve locked Triggers on correct Conditions ( FTC AND FTO . Or When Retries = Allowed Attempts ) 
+
+Can Set Allowed Number of Retries / Can Enable and Disable Retries
+
+### What Doesn't Work 
+
+Retry Req Signals Are Buggy 
+
+Current Retries should Reset when the toggle Open/Close is Swapped. 
+
+
+Needs to Have Auto Added Feedback to Simplify Testing , Can then add a Toggle_Bit for Testing ( Acting like the valve has a fault that can be set and reset from the HMI ) 
+***
