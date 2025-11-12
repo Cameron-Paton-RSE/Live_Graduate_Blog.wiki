@@ -12,6 +12,9 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 [Past Projects List ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List) 📘
 
+[I/O Schedule Learning ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/I-O-Scheduling-%E2%80%90-Learning-and-Example) 📘
+
+
 [Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) 🏡
 
 [Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)📦
