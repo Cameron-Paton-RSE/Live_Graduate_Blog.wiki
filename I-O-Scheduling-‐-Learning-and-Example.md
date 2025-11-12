@@ -12,6 +12,8 @@
 [Structure of I/O Schedule  ](#Evaluate_Section) :heavy_plus_sign:
 
 [Example I/O Schedule](#Evaluate2_Section) :heavy_plus_sign:
+
+[Real World Example](#Evaluate3_Section) :heavy_plus_sign:
 ***
 
 
@@ -355,9 +357,23 @@ Helps technicians find the device during installation or troubleshooting.
 
 **Compliance:** Meets industry standards for documentation
 
+***
+
+# Real World Example - Carron Valley 
+
+<a name="Evaluate3_Section"></a>
 
 
 
+<img width="941" height="731" alt="image" src="https://github.com/user-attachments/assets/d387ff9c-3073-4e89-af90-9d67b00dd5c3" />
 
 
 
+**Important Notes for I/O Schedule**
+
+
+•	Segregate A and B Channels on Different Slots 
+
+•	10-20% Spares Added 
+
+•	Rack and Slot Number Double Check Before Complete 
