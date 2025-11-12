@@ -38,6 +38,16 @@ Think of it as the map between the physical world and the control logic.
 
 
 
+<img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/3b0ce73a-25c1-4892-bae4-0b10e9d17e1d" />
+
+
+
+
+
+
+
+
+
 ***
 
 
@@ -377,3 +387,10 @@ Helps technicians find the device during installation or troubleshooting.
 •	10-20% Spares Added 
 
 •	Rack and Slot Number Double Check Before Complete 
+
+
+
+
+***
+
+<img width="1390" height="789" alt="image" src="https://github.com/user-attachments/assets/1a791017-79c0-4666-8dbe-5d8a6ddcf4f1" />
