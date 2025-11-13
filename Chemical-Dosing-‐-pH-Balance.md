@@ -1,6 +1,15 @@
 # Chemical Dosing - pH Balance and Control  
 
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/326642dc-efc2-40ae-9577-a55afa1614cb" />
+
+
+
+
+
+
+
+
 
 
 ## Internal Navigation
@@ -26,6 +35,10 @@ Real plants aren’t perfectly linear: buffering around neutrality, sensor lag, 
 
 
 # Purpose of Chemical Dosing   :
+
+
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/944ae454-69fd-4fa8-a0ae-226fa06b94ce" />
+
 
 
 **Safety & Compliance:**
@@ -62,6 +75,15 @@ Real plants aren’t perfectly linear: buffering around neutrality, sensor lag, 
 
 
 
+![alkali_dosing_annotated](https://github.com/user-attachments/assets/446ef45d-f5ee-48db-afb3-8bd4b4540ca5)
+
+
+
+
+
+
+
+
 
 # Control Modes 
 
@@ -74,6 +96,10 @@ When to use Flow‑based (Mode 1): stable inflow chemistry, known setpoint, mini
 
 
 Measure Flow → Multiply by k_flow → Command Pump Speed/Stroke
+
+<img width="314" height="687" alt="image" src="https://github.com/user-attachments/assets/20092f36-3019-42b0-8f65-f9d45b5ef32d" />
+
+
 ***
 
 Dosing rate = k_flow × Flow (L/s)
@@ -102,6 +128,12 @@ When to use PID‑based (Mode 2): changing loads/flows, better disturbance rejec
 
 
 Measure pH → Compute Error (SP − PV) → PID → Pump Command
+
+
+
+<img width="287" height="741" alt="image" src="https://github.com/user-attachments/assets/85f950f8-870a-472d-b1b1-72fff5b6e101" />
+
+
 
 ***
 Closed‑loop control: adjust dosing based on pH error
@@ -136,6 +168,12 @@ Base Rate = k_flow × Flow
 Trim = PID(Error) × TrimFactor
 
 Total = Base Rate + Trim
+
+
+
+
+<img width="429" height="784" alt="image" src="https://github.com/user-attachments/assets/be5a0c87-17da-4621-9915-9167d694458b" />
+
 
 ***
 
@@ -245,6 +283,65 @@ PID trim usually scaled down (e.g., 20% of full PID output)
 ***
 # Test Simulation in Python 
 
+**Key Components:**
+
+
+PID Controller Class (PID)
+
+* Implements a standard PID algorithm with anti-windup and derivative-on-measurement.
+
+* Calculates dosing commands based on pH error.
+
+
+
+Process Model (PHProcessModel)
+
+Simulates real-world pH dynamics:
+
+* Transport delay (chemical takes time to affect pH).
+
+* Sensor lag and Gaussian noise.
+
+* Buffering effect near neutrality (pH 7).
+
+* Drift to mimic natural changes.
+
+
+
+
+
+Simulator (PHCorrectionSimulator)
+
+Runs in a background thread.
+Supports three modes:
+
+* Mode 1: Flow-based dosing (open loop).
+
+* Mode 2: PID-based dosing (closed loop).
+
+* Mode 3: Flow baseline + PID trim (hybrid).
+
+
+Includes chemical minimization logic (deadband, hysteresis, PWM micro-dosing).
+
+
+
+GUI (App)
+
+* Tabs for Overview, Trends, Live Data, and PID Review.
+
+* Real-time plots of pH vs time and dosing rates.
+
+* Controls for flow, initial pH, target pH, ramp duration, and PID tuning.
+
+* Visual pump animations and alarm indicators.
+
+
+
+
+
+
+
 <a name="Evaluate_Section"></a>
 
 
@@ -340,5 +437,13 @@ Runs for ~30 seconds simulated time.
 ![ph_gui_bounce](https://github.com/user-attachments/assets/f7160407-9cc7-44b5-9ed7-154ddfacd244)
 
 
+### ✅ **Similarities vs Differences in Simulation vs Real-World Signals**
 
+| 🔍 **Aspect**            | ✅ **Similarities**                                                                                   | ⚠️ **Differences**                                                                                     |
+|---------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| **Sensor Behavior**       | Gaussian noise and first-order lag, similar to real pH probes                                      | Fixed drift & noise; real drift varies unpredictably and noise may be correlated                      |
+| **Transport Delay**       | Chemical dosing effect delayed, as in real pipelines                                               | Ideal actuators; pumps respond instantly in the model, unlike real pumps with inertia and calibration |
+| **Chemistry**             | Nonlinear buffering near pH 7 mimics real water chemistry                                          | Simplified chemistry; real systems have complex ionic interactions, temperature effects, multi-variable influences |
+| **Control Strategy**      | PWM micro-dosing used to avoid overshoot and reduce chemical waste                                 | Single-variable control; real plants often control multiple parameters (pH, ORP, conductivity)        |
+| **PID Behavior**          | Integral windup prevention and derivative filtering reflect real controller design                 | No hardware faults; simulation assumes perfect sensors and actuators                                   |
 
