@@ -43,6 +43,9 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 [pH Correction](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chemical-Dosing-%E2%80%90-pH-Balance)🔄 
 
 
+[History of Water Treatment ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))🔄 
+
+
 
 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures) 🐀🐀🐀
 
