@@ -95,9 +95,61 @@ Waste disposal practices were rudimentary, prioritizing convenience and smell re
 
 ## Early Innovations    :
 
+1804: Sand filters introduced in Scotland, marking the first systematic water purification effort.
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/73cdc07b-aaad-4687-9005-acd1612d3447" />
+
+
+
+1829: John Gibb installs the first slow sand filters to purify Thames water.
+
+<img width="300" height="451" alt="image" src="https://github.com/user-attachments/assets/8ed0aad7-824c-448d-b965-280797c60467" />
+
+
+
+1841: Lime softening applied to Thames River water to reduce hardness.
+
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f1652b83-1478-48b7-bc66-02f87edfcea5" />
+
+
+
 ## Health Crisis And Breakthroughs     :
 
+1832: Cholera pandemic reaches London, sparking fear and confusion.
+
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/a3267a24-6802-471c-8010-ff1de3de4272" />
+
+
+
+1830s–1850s: Repeated cholera outbreaks expose the dangers of polluted water.
+
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/0228e0f6-bd38-4206-8aea-39329ace864d" />
+
+
+1854: Broad Street cholera outbreak—John Snow links disease to a contaminated pump, challenging prevailing beliefs.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/d6b30997-993a-40e8-a410-eec92c69e32a" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/107c3b5f-339e-4d91-9adb-2999ca0d17b4" />
+
+
+
+
+Despite Snow’s evidence, Miasma Theory (disease from “bad air”) dominated until late 1800s, delaying acceptance of germ theory until late 1860.
+
+
+
+Cholera epidemics fueled panic, misinformation, and xenophobia, with immigrants often blamed.
+
+
+
+
+
+
 ## Beginnings of Sanitisation and Sewerage     :
+
+
 
 ## Early Chemical Treatment and Disinfection    :
 
