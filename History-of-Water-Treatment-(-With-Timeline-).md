@@ -11,9 +11,7 @@
 
 [Early 20th Century ](#Evaluate_Section) :heavy_plus_sign:
 
-
 [Mid 20th Century ](#Evaluate2_Section) :heavy_plus_sign:
-
 
 [Late 20th Century ](#Evaluate3_Section) :heavy_plus_sign:
 
@@ -22,45 +20,109 @@
 
 
 
-# Project Background
+# Pre-19th Century 
 <a name="Comparelib_Section"></a>
 
 
 
-# Brief For Adding Functionality  :
+## Primitive Systems  :
  
+
+The earliest evidence of water sourcing comes from Cyprus water wells (c. 8500 BCE), showing humanity’s dependence on natural water availability.
+
+
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/aa771cb1-0c90-4fb2-af37-5137299c7fa0" />
+
+
+
+Communities relied on wells and streams as primary water sources, viewing water as a resource to be collected rather than managed.
+
+
+## What Was Done ?  :
+
+
+Basic attempts at sanitation emerged, such as the Skara Brae indoor latrine (c. 3000 BCE), indicating early awareness of waste separation.
+
+<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/c214e02b-84b9-4acd-b0d7-32479b168e30" />
+
+
+Wastewater was often dumped on nearby farmland or directed into drains with pots of water, aiming to remove foul smells rather than prevent disease.
+
+
+<img width="768" height="384" alt="image" src="https://github.com/user-attachments/assets/dcb37103-35d6-4468-b2d0-1f2c4732dbff" />
+
+
+
+Sewage farms were used in some settlements, but there was no concept of pathogen control.
+
+
+## Limited Understanding   :
+
+
+The Miasma Theory, advanced by Hippocrates, dominated thinking: illness was believed to come from “bad air,” not contaminated water.
+
+
+<img width="320" height="400" alt="image" src="https://github.com/user-attachments/assets/584b3f31-1f7d-41dd-ba85-213d7ff01f68" />
+
+<img width="404" height="400" alt="image" src="https://github.com/user-attachments/assets/fc74c9a6-312a-4556-af3e-297ec13322b7" />
+
+
+
+Outbreaks of disease were misunderstood, as infectious pathogens in water were unknown.
+
+Sanitation efforts focused on odor control, not germ prevention
+
+***
+
+
+
+**Key Characteristics of the Era**
+
+Water was essential for survival, but unmanaged and unprotected.
+
+Settlements were dependent on water availability, shaping where communities developed.
+
+Waste disposal practices were rudimentary, prioritizing convenience and smell reduction over health.
+
 
 
 
 ***
 
-# How It Works ( Basic Version ) 
+# 19th Century 
 
 <a name="Compare_Section"></a>
 
+## Early Innovations    :
+
+## Health Crisis And Breakthroughs     :
+
+## Beginnings of Sanitisation and Sewerage     :
+
+## Early Chemical Treatment and Disinfection    :
 
 
 
 ***
 
-# Adding Functionality  
+# Early 20th Century  
 
 <a name="Evaluate_Section"></a>
 
-## How Can We Add Desired Functionality ? 
 
 
 
 
-# Adding Functionality  
+
+# Mid 20th Century  
 
 <a name="Evaluate2_Section"></a>
 
-# Adding Functionality  
+# Late 20th Century   
 
 <a name="Evaluate3_Section"></a>
 
-# Adding Functionality  
+# 21st Century  
 
 <a name="Evaluate4_Section"></a>
 
