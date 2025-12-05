@@ -5,11 +5,19 @@
 
 ## Internal Navigation
 
-[Project Background](#Comparelib_Section) :heavy_plus_sign:
+[Pre-19th Century](#Comparelib_Section) :heavy_plus_sign:
 
-[How Do the Functions Work  ](#Compare_Section) :heavy_plus_sign:
+[19th Century   ](#Compare_Section) :heavy_plus_sign:
 
-[Adding Functionality  ](#Evaluate_Section) :heavy_plus_sign:
+[Early 20th Century ](#Evaluate_Section) :heavy_plus_sign:
+
+
+[Mid 20th Century ](#Evaluate2_Section) :heavy_plus_sign:
+
+
+[Late 20th Century ](#Evaluate3_Section) :heavy_plus_sign:
+
+[21st Century ](#Evaluate4_Section) :heavy_plus_sign:
 ***
 
 
@@ -43,6 +51,18 @@
 
 
 
+
+# Adding Functionality  
+
+<a name="Evaluate2_Section"></a>
+
+# Adding Functionality  
+
+<a name="Evaluate3_Section"></a>
+
+# Adding Functionality  
+
+<a name="Evaluate4_Section"></a>
 
 
 
