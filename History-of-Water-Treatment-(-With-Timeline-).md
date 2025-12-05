@@ -150,8 +150,52 @@ Cholera epidemics fueled panic, misinformation, and xenophobia, with immigrants 
 ## Beginnings of Sanitisation and Sewerage     :
 
 
+1851: First public flushing toilet introduced (cost: one penny).
+
+<img width="439" height="326" alt="image" src="https://github.com/user-attachments/assets/b9a6b421-a8f7-48e1-b793-52a24ad6df7e" />
+
+
+1858: The Great Stink—foul Thames odor forces urgent political action.
+
+<img width="400" height="294" alt="image" src="https://github.com/user-attachments/assets/34f3a943-9e84-41fb-973c-abf1293c6c79" />
+
+
+1875: Completion of Bazalgette’s sewer network, a milestone in urban sanitation.
+
+
+<img width="691" height="466" alt="image" src="https://github.com/user-attachments/assets/5d2dbe73-24b9-49c4-923c-361e95ed7b76" />
+
+
+
+Waste disposal shifted from farmland dumping to diversion downstream, reducing local contamination
+
+<img width="630" height="420" alt="image" src="https://github.com/user-attachments/assets/1fb2da7b-3688-458b-856d-95e16210cc4a" />
+
+
 
 ## Early Chemical Treatment and Disinfection    :
+
+
+1879: Chlorinated lime used to treat sewage from typhoid patients.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/cfa34d3d-7527-4d9c-9b9d-49b33e72e085" />
+
+
+1887: William Dibdin formulates principles for filtration.
+
+<img width="319" height="476" alt="image" src="https://github.com/user-attachments/assets/3e10bdf3-fbb6-48f2-b280-e473448e389d" />
+
+
+
+1890: First chemical precipitation sewage treatment in Massachusetts.
+
+
+
+
+1894: Moritz Traube proposes chloride of lime for germ-free water.
+
+
+1897: Maidstone adopts the first chlorinated water supply, pioneering chemical disinfection.
 
 
 
