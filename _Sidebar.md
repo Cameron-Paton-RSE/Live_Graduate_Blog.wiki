@@ -40,6 +40,10 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 [Learning Lifecycle](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-Project-Software-Lifecycle)🔄 
 
+[pH Correction](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chemical-Dosing-%E2%80%90-pH-Balance)🔄 
+
+
+
 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures) 🐀🐀🐀
 
 ***
