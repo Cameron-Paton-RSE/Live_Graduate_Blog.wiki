@@ -47,6 +47,10 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 
 
+[Opportunities for Robotics in Industry ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))🔄 
+
+
+
 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures) 🐀🐀🐀
 
 ***
