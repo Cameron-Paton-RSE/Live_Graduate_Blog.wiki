@@ -45,6 +45,10 @@ Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different 
 
 [History of Water Treatment ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))🔄 
 
+[Sewage Treatment ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Sewage-Treatment)🔄 
+
+
+
 
 
 [Opportunities for Robotics in Industry ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))🔄 
