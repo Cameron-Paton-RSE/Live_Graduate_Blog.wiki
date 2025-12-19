@@ -44,6 +44,10 @@
  In Scotland, most households and businesses are connected to systems managed by Scottish Water, and treatment infrastructure is often designed and delivered by companies like Ross-shire Engineering (RSE).
 
 
+
+<img width="565" height="863" alt="image" src="https://github.com/user-attachments/assets/615d1018-c40f-4d6a-9306-c4c20b2607c6" />
+
+
  
 ***
 
