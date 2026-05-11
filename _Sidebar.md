@@ -44,6 +44,8 @@ Use the sections below to explore projects, training, and technical development.
 ## 🧠 Development & Extras  
 
 - 🧗 [Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training)  
+
+- 🧗 [IET Process](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/IET-%E2%80%90-Info-&-Professional-Registration)  
 - 🤖 [Robotics in Industry](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))  
 
 ---
