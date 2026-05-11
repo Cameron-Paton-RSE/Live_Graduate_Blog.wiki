@@ -5,6 +5,9 @@
 
 <br/><br/>
 <h2>Chemical & Biological Treatment — Graduate Tour</h2>
+
+<img width="1123" height="473" alt="image" src="https://github.com/user-attachments/assets/b4093d31-2660-4f89-b89a-2aad65cec179" />
+
 <p><em>Site tour, team presentation, and how it connects to Control Systems Engineering</em></p>
 <br/>
 
