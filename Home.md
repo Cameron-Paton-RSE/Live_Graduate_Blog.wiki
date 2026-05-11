@@ -38,16 +38,6 @@ This blog serves to:
 
 I believe in learning by doing — whether it's building function blocks from scratch, reverse-engineering GitHub projects, or combining features from multiple tutorials to create something new. This blog reflects that hands-on mindset and my commitment to continuous improvement. PLC and HMI Design training does exist but the Costs are ridiculous. This Serves as a location for exploring more options for training instead of needing to spend £2000 per Siemens Training Course. 
 
-------------------
-
-
-
-
-
-<img width="883" height="771" alt="image" src="https://github.com/user-attachments/assets/cfb380f4-805f-48f3-a29f-3ac0e92cce46" />
-
-
-
 
 ---
 
