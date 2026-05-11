@@ -204,5 +204,5 @@ This significantly improved my confidence when approaching **live commissioning 
 <div align="center">
 <em>Part of the RSE Graduate Programme — cross-stream exposure visits</em>
 <br/><br/>
-<img src="https://www.ross-eng.com/wp-content/uploads/2020/02/rse-logo-dark.png" width="100" alt="RSE"/>
+
 </div>
