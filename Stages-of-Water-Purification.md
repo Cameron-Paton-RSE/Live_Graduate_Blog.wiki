@@ -1,5 +1,12 @@
 # Stages of Water Purification 🧊
 
+
+
+<img width="700" height="650" alt="image" src="https://github.com/user-attachments/assets/cfb380f4-805f-48f3-a29f-3ac0e92cce46" />
+
+
+
+
 ## Internal Navigation
 
 [Raw Water ](#Comparelib_Section) :heavy_plus_sign:
