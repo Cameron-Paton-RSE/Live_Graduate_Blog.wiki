@@ -1,13 +1,5 @@
 
 
-
-
-
-
-
-
-
-
 <div align="center">
 
 <a href="https://www.ross-eng.com/">
