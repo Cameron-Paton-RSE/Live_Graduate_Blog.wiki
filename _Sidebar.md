@@ -1,64 +1,68 @@
 
+## 📚 Wiki Navigation  
 
-***
-# 📚 Wiki Page Links  
+Welcome to the **RSE Graduate Blog Wiki**.  
+Use the sections below to explore projects, training, and technical development.
 
-Welcome to the RSE Graduate Blog Wiki! Use the links below to explore different sections of your journey, training, and technical development.
+---
 
----------------------
+## 🏡 Core Pages  
+
+- 🏡 [Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki)  
+- 📘 [Past Projects List](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List)  
+- 📍 [Past Sites](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-%E2%80%90-Learn-and-Understand)  
+
+---
+
+## ⚙️ Control Systems & Software  
+
+- ⚙️ [PLC Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training)  
+- 🖥️ [HMI Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training)  
+- 🌐 [WinCC Unified](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-WinCC-Unified)  
+- 🔄 [Learning Lifecycle](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-Project-Software-Lifecycle)  
+
+---
+
+## 🧩 Engineering Projects & Learning  
+
+- 📦 [Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)  
+- 📊 [Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments)  
+- 📘 [I/O Scheduling Learning](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/I-O-Scheduling-%E2%80%90-Learning-and-Example)  
+- 💧🔄⚙️ [2 Way Valve](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/%F0%9F%92%A7%F0%9F%94%84-2WayValve%F0%9F%94%A7%E2%9A%99%EF%B8%8F)  
+
+---
+
+## 💧 Water & Process Knowledge  
+
+- 🔄 [pH Correction](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chemical-Dosing-%E2%80%90-pH-Balance)  
+- 📍 [Stages of Purification](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Water-Purification)  
+- 🔄 [History of Water Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))  
+- 🔄 [Sewage Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Sewage-Treatment)  
+
+---
+
+## 🧠 Development & Extras  
+
+- 🧗 [Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training)  
+- 🤖 [Robotics in Industry](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))  
+
+---
+
+## 🐀 Bonus  
+
+- 🐀🐀🐀 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures)  
+
+---
+
+<div align="center">
+  <img src="https://www.rsewater.com/wp-content/themes/rse/images/rse.svg" width="180" alt="Ross-Shire Engineering"/>
+</div>
 
 
-## 🚀 Navigation Hub  
-
-[Past Projects List ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-List) 📘
-
-[I/O Schedule Learning ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/I-O-Scheduling-%E2%80%90-Learning-and-Example) 📘
-
-
-[Home Page](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki) 🏡
-
-[Live Library Project](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Live-Library-Project#git_Section)📦
-
-[PLC](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/PLC-Training) ⚙️
-
-[HMI](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/HMI-Training) 🖥️
-
-[Library Compare](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Library-Comparisons-and-Comments) 📊
-
-[Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training) 🧗
-
-[Past Sites](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Past-Project-%E2%80%90-Learn-and-Understand) 📍
-
-[Stages of Purification](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Water-Purification) 📍
 
 
 
 
-[WinCC Unified](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-WinCC-Unified) 🌐
-
-[2WayValve](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/💧🔄-2WayValve🔧⚙%EF%B8%8F) 💧🔄🔧⚙️
-
-[Learning Lifecycle](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Learning-Project-Software-Lifecycle)🔄 
-
-[pH Correction](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chemical-Dosing-%E2%80%90-pH-Balance)🔄 
-
-
-[History of Water Treatment ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))🔄 
-
-[Sewage Treatment ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Sewage-Treatment)🔄 
-
-
-
-
-
-[Opportunities for Robotics in Industry ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))🔄 
-
-
-
-[Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures) 🐀🐀🐀
-
-***
-![Ross Shire Engineering](https://www.ross-eng.com/wp-content/uploads/2020/02/rse-logo-dark.png)
 
 
 
