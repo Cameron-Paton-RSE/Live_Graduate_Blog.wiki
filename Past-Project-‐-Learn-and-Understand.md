@@ -6,6 +6,8 @@
 
 [Camisky  ](#Compare_Section) :heavy_plus_sign:
 
+[Lintrathen  ](#Compare2_Section) :heavy_plus_sign:
+
 [Carron Valley  ](#Evaluate_Section) :heavy_plus_sign:
 ***
 
@@ -23,6 +25,211 @@
 # Camisky
 
 <a name="Compare_Section"></a>
+
+
+
+***
+
+# Lintrathen
+
+<a name="Compare2_Section"></a>
+
+# 🏞️ History of Lintrathen
+
+The **Loch of Lintrathen** began as a natural glacial loch in Angus, situated in Glen Isla. For centuries, it existed as part of the natural landscape, draining via the Melgam Water, with no large-scale engineered use.  
+
+By the mid‑19th century, **Dundee’s rapid industrial expansion** placed increasing strain on local water supplies. Periods of drought and growing demand exposed the limitations of existing sources, prompting the search for a reliable upland reservoir.  
+
+To address this, the **Dundee Water Commissioners** acquired the loch and surrounding land in the early 1870s, marking the beginning of its transformation into a strategic public water supply.  
+
+<img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/e3b47f8a-e9cc-41c0-aae6-ad5e817b0e56" />
+
+
+***
+
+## Construction of Lintrathen Reservoir  
+
+
+Major construction works included:  
+
+* Construction of an **earth embankment dam** at the loch outfall  
+* Raising the natural water level to increase storage capacity  
+* Installation of **sluice gates and intake structures**  
+* Development of **gravity-fed pipelines** supplying Dundee  
+
+The works converted the natural loch into a **major impounding reservoir**, which officially came into operation in **1875**.  
+
+This project represents a classic example of **Victorian water engineering**, utilising upland storage and gravity conveyance to supply growing urban populations.  
+
+
+<img width="1525" height="848" alt="image" src="https://github.com/user-attachments/assets/70e676d7-d9b5-4fa9-a752-d5f5b2d80764" />
+
+
+
+---
+
+## Expansion and Early Upgrades (1911–1912)  
+
+
+With continued population growth in Dundee, further expansion was required:  
+
+* The **dam height was increased** around 1911–1912  
+* Storage capacity was significantly expanded  
+* Improvements were made to maintain supply reliability  
+
+These upgrades ensured Lintrathen remained the **primary water source** for the region into the 20th century.  
+
+---
+
+## Integration with Regional Supply System  
+
+
+To improve long-term supply resilience:  
+
+* The **Backwater Reservoir** was constructed (completed **1969**)  
+
+
+* Lintrathen became part of a **linked reservoir system**  
+
+**System Roles:**  
+
+- **Backwater Reservoir** → Bulk storage  
+- **Lintrathen Reservoir** → Balancing and supply  
+
+This integration allowed improved **flow regulation and drought resilience**, reducing reliance on a single water source.  
+
+
+<img width="1200" height="799" alt="image" src="https://github.com/user-attachments/assets/e2adc8de-539e-459c-a080-150ee4453d4f" />
+
+---
+
+## Landscape Changes  
+
+
+The creation and expansion of Lintrathen Reservoir led to significant local changes:  
+
+- Partial **flooding of surrounding land**  
+- Adjustment of local infrastructure, including roads and farmland  
+- Construction of **reservoir lodges and operational buildings**  
+
+Over time, the area evolved from a purely engineered system into a **mixed-use environment combining infrastructure and nature**.  
+
+<img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/9d1786f8-c343-4446-97e9-d40665ce2bc7" />
+
+
+---
+
+## Environmental Significance  
+
+
+
+Today, Loch of Lintrathen is recognised for its environmental importance:  
+
+- Designated a **Site of Special Scientific Interest (SSSI)**  
+- Classified as a **Ramsar wetland site**  
+- Supports diverse populations of **waterfowl and migratory birds**  
+
+The reservoir now serves a dual role as both a **critical water supply asset and an ecological habitat**.  
+
+***
+
+## Modern Water Treatment System  
+
+Water from Lintrathen is no longer treated locally at the reservoir.  
+
+Instead:  
+
+- Raw water is transferred to **Clatto Water Treatment Works (WTW)** near Dundee  
+- The system supplies **Dundee, Angus, and surrounding areas**  
+
+**Typical Treatment Process:**  
+
+* Coagulation and clarification  
+* Rapid gravity filtration  
+* Final disinfection (chlorination)  
+
+---
+
+## Modern Developments and Resilience  
+
+Recent upgrades focus on improving network flexibility and resilience:  
+
+- Installation of **transfer pipelines** between sources  
+- Capability to **abstract water from the River Isla** during droughts  
+- Improved monitoring and operational control systems  
+
+These developments ensure Lintrathen remains part of a **robust, interconnected water supply network**.  
+
+***
+
+## 📜 Lintrathen Water System Timeline  
+
+# 📜 Lintrathen Water Works Timeline  
+
+| Year | Event |
+|------|-------|
+| 🌿 Pre‑1800s | Natural glacial loch in Glen Isla |
+| 🏗️ **1873–1875** | Loch dammed and converted into a reservoir for Dundee |
+| 🚰 **1875** | Reservoir officially brought into service |
+| 📈 **1911–1912** | Dam raised to increase storage capacity |
+| 🔗 **1969** | Backwater Reservoir completed and integrated |
+| 🌿 Late 20th C | Designated SSSI and Ramsar site |
+| 🔄 2000s–Present | Network upgrades improve resilience |
+| 🚰 Today | Key raw water source for regional supply |
+
+***
+
+## 📊 Key Statistics  
+
+- **Type:** Upland impounding reservoir (modified natural loch)  
+- **Opened:** 1875  
+- **Function:** Public water supply  
+- **System Role Today:** Raw water storage and balancing reservoir  
+
+***
+
+## Modern Engineering Context  
+
+Lintrathen represents a **transition from Victorian infrastructure to a modern water network**:  
+
+- Originally: **Single-source gravity-fed supply**  
+- Today: **Integrated multi-source system with centralised treatment**  
+
+This evolution reflects broader trends in water engineering:  
+
+- Increased **network interconnectivity**  
+- Centralised **treatment works (WTW)**  
+- Greater focus on **resilience and environmental protection**  
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
