@@ -71,3 +71,21 @@ Chase client for original Modicon ladder logic / programme files to support the 
 - [ ] Confirm with client — will they fund the reverse engineering / FDS work separately?
 - [ ] Obtain existing Modicon 984 software files before commencing re-engineering
 - [ ] Fill in blank fields in the control system inspection table above
+
+## ⚙️ Control System Overview
+
+<div align="center">
+
+assets/images/plc.png">
+  assets/images/plc.png" width="200"/><br/>
+  <sub>PLC Architecture</sub>
+</a>
+
+<br><br>
+
+assets/images/hmi.png">
+  assets/images/hmi.png" width="200"/><br/>
+  <sub>HMI Overview</sub>
+</a>
+
+</div>
