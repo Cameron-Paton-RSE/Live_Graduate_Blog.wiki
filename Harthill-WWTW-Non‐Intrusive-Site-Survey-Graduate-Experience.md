@@ -4,8 +4,9 @@
 **Site:** Harthill Wastewater Treatment Works
 **Scope:** PLC Migration — Modicon 984 → Siemens S7-1500 + New HMI
 
+<img width="400" height="300" alt="72b42be0-6e43-45b7-a010-32fe0826c48f" src="https://github.com/user-attachments/assets/09478fc5-1546-4342-a5d0-c4110c68fe08" />
 
-<img width="800" height="600" alt="3ab154a4-250f-4acb-a15e-e16ca7bffc03" src="https://github.com/user-attachments/assets/ff4926ae-d862-4232-9fea-30885853c19a" />
+
 
 ## Client Requirements
 
@@ -34,16 +35,13 @@
 ### 2. Existing Control System Inspection
 Recorded the following details from the existing Modicon 984 installation:
 
-| Field | Detail |
-|---|---|
-| Make | Modicon |
-| Model | 984 |
-| Year | |
-| Ports | |
-| Slots | |
-| Power Supply | |
-| Comms | |
-| Existing Software | Requested from client |
+
+
+<img width="400" height="300" alt="5a6c0a7b-928e-41c7-85c3-2dc53abdb7d2" src="https://github.com/user-attachments/assets/3d8bf68d-ccaf-4471-af69-fb9d5184a279" />
+<img width="400" height="300" alt="66da65ff-efbb-4cc7-9ecc-b679a6c47c22" src="https://github.com/user-attachments/assets/9225d396-2fd8-4246-90e9-c16ed781e1b3" />
+
+
+
 
 ### 3. Site Walkround
 - Walked the full site inspecting assets and active processes across the treatment works
@@ -73,21 +71,10 @@ Chase client for original Modicon ladder logic / programme files to support the 
 - [ ] Obtain existing Modicon 984 software files before commencing re-engineering
 - [ ] Fill in blank fields in the control system inspection table above
 
-## ⚙️ Control System Overview
-
-<div align="center">
-
-
-
-[📸 View Photo Gallery](https://cameron-paton-rse.github.io/Live_Graduate_Blog/HarthillGallery.html)
 
 
 
 
-
-
-
-----------
 # 📸 Site Survey Photos — Harthill WWTW
 
 <div align="center">
