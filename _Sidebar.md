@@ -45,7 +45,10 @@ Use the sections below to explore projects, training, and technical development.
 
 ## 🧠 Development & Extras  
 
-- 🧗 [Extra Grad Training](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training)  
+- 🧗 [Graduate Module 1](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training)  
+
+- 🧗 [Graduate Module 2](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-2)  
+
 - 🧗 [Chem Bio Grad Tour](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chem-Bio-Tour-and-Presentation)  
 
 - 🧗 [IET Process](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/IET-%E2%80%90-Info-&-Professional-Registration)  
