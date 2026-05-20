@@ -48,6 +48,9 @@ The second residential graduate development event focused on personality profili
 **Summary:**
 Graduates were split into subgroups (System Integration / Control Systems) and challenged to come up with fundraising event ideas. Each group developed their concept and presented it to the cohort and Sonya, before returning to the office to set actions to make the idea happen.
 
+<img width="1157" height="280" alt="image" src="https://github.com/user-attachments/assets/1c5e481e-5fd7-4d21-8d20-9acbe8c95c3d" />
+
+
 **Key Features:**
 - Small group ideation and concept development
 - Presentations delivered in front of the full cohort
@@ -58,6 +61,10 @@ Graduates were split into subgroups (System Integration / Control Systems) and c
   - Step Challenges
   - Ice Bucket Challenges
   - Casino Nights
+
+<img width="1175" height="279" alt="image" src="https://github.com/user-attachments/assets/12b0df35-da84-46ff-aa7c-f29141232166" />
+
+
 
 **Learning Outcome:**
 Practised presenting ideas confidently under light pressure. Developed skills in quick ideation, group coordination, and turning a concept into actionable next steps.
@@ -87,6 +94,12 @@ Encouraged friendly competition, teamwork under pressure, and having fun as a gr
 **Summary:**
 The D.I.S.C personality profiling framework was introduced and explored in depth. Graduates completed their own profiles and discussed how different personality types interact, communicate, and work together most effectively.
 
+
+<img width="745" height="583" alt="image" src="https://github.com/user-attachments/assets/ebd4f077-7a24-4d48-bc28-719717b8eaf0" />
+
+<img width="702" height="657" alt="image" src="https://github.com/user-attachments/assets/7165ca11-39ca-44f8-89fc-d7134cceff5e" />
+
+
 **Key Takeaways from D.I.S.C:**
 - Profiles are not rigid — they shift based on environment, pressure, stress, and deliberate mindset choices
 - Other people's perceptions of you can vary depending on their own personality type
@@ -94,8 +107,6 @@ The D.I.S.C personality profiling framework was introduced and explored in depth
 - High-contrast personality types may benefit from meeting in the middle
 - Extrapolate the best features of other people's traits and working styles
 - Be adaptive and flexible to what the situation requires
-
-**D.I.S.C Takeaways Summary:**
 - Variable approaches depending on context
 - Understand what pushes us out of our comfort sectors
 - Conscious decisions vs environmental factors
@@ -119,7 +130,21 @@ A practical example of how your personality profile shapes the way you communica
 
 > **Influence-led reframe:** *"The board has been loving the work we've been doing on this project. They want to fast-track the deadline by a week because they know we have it in us and trust our skills."*
 
+
+
 Same message, different framing — tailored to motivate rather than inform.
+
+
+
+<img width="814" height="614" alt="image" src="https://github.com/user-attachments/assets/3aa1d1c0-6815-4446-8c5a-4323ae0be9ec" />
+
+
+### Tailor to Personality 
+
+
+<img width="685" height="639" alt="image" src="https://github.com/user-attachments/assets/17b2f954-b5bc-48a5-a6f0-e1d9e9779b8b" />
+
+
 
 ***
 
@@ -131,12 +156,21 @@ Same message, different framing — tailored to motivate rather than inform.
 **Summary:**
 A workshop session explored what makes a strong team and what qualities define effective leadership. The session prompted reflection on ownership, alignment, and how leaders handle difficult situations.
 
+
+<img width="989" height="572" alt="image" src="https://github.com/user-attachments/assets/33c7e44d-b3d8-4cb1-8d7b-63b2ba23a568" />
+
+
+
+
 **What Makes a Good Leader?**
 - Keep the team aligned — everyone knows what to do
 - Everyone owns what they do
 - You don't need all the answers in order to lead
 - Ownership creates trust and support
 - Difficult conversations are leadership's responsibility
+
+
+<img width="467" height="512" alt="image" src="https://github.com/user-attachments/assets/0ed7c603-affc-4c10-8b58-9a0fbaf8bc8c" />
 
 ***
 
@@ -147,6 +181,10 @@ A workshop session explored what makes a strong team and what qualities define e
 
 **Summary:**
 A previous graduate, Sarah Wardlaw, shared her experience and reflections from her time in the programme. Her talk centred on personal growth, confidence, and the mindset shifts that come with experience.
+
+
+<img width="1166" height="504" alt="image" src="https://github.com/user-attachments/assets/b0e5c032-1703-44e1-b9d1-eade08cfd588" />
+
 
 **Key Reflections:**
 - **I SAW** — Observation is the first step
@@ -168,6 +206,10 @@ A previous graduate, Sarah Wardlaw, shared her experience and reflections from h
 
 **Summary:**
 A reflective session on a real situation that didn't go to plan — used as a vehicle for honest discussion around mistakes, support networks, and resilience.
+
+
+<img width="1296" height="542" alt="image" src="https://github.com/user-attachments/assets/23bf6fcc-598d-4af3-8b96-8f4ea781c448" />
+
 
 **Bonus Lessons Learned:**
 - Networks can be incredibly helpful when things go wrong
