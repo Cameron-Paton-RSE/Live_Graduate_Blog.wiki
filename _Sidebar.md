@@ -45,7 +45,7 @@ Use the sections below to explore projects, training, and technical development.
 
 ## 🧠 Development & Extras  
 
-- 🧗 [Graduate Module 1](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Extra-Grad-Training)  
+- 🧗 [Graduate Module 1](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-1)  
 
 - 🧗 [Graduate Module 2](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-2)  
 
