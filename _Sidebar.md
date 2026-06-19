@@ -30,7 +30,7 @@ Use the sections below to explore projects, training, and technical development.
 - 📘 [I/O Scheduling Learning](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/I-O-Scheduling-%E2%80%90-Learning-and-Example)  
 - 💧🔄⚙️ [2 Way Valve](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/%F0%9F%92%A7%F0%9F%94%84-2WayValve%F0%9F%94%A7%E2%9A%99%EF%B8%8F) 
 - 💧⚙️ [Harthill WWTW Non-Intrusive Survey](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Harthill-WWTW-Non%E2%80%90Intrusive-Site-Survey-Graduate-Experience)  
-- 💧⚙️ [Lintrathen WTW Commissioning Experience ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Lintrathen-%E2%80%90-First-Commissioning-Experience-(-RGF-Filters-and-Poly-Dosing-))  
+- 💧📣⚙️ [Lintrathen WTW Commissioning Experience ](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Lintrathen-%E2%80%90-First-Commissioning-Experience-(-RGF-Filters-and-Poly-Dosing-))  
 
 ---
 
@@ -38,20 +38,20 @@ Use the sections below to explore projects, training, and technical development.
 
 - 🔄 [pH Correction](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chemical-Dosing-%E2%80%90-pH-Balance)  
 - 📍 [Stages of Purification](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Water-Purification)  
-- 🔄 [History of Water Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))  
-- 🔄 [Sewage Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Sewage-Treatment)  
+- 🧮 [History of Water Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/History-of-Water-Treatment-(-With-Timeline-))  
+- 🔎 [Sewage Treatment](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Stages-of-Sewage-Treatment)  
 
 ---
 
 ## 🧠 Development & Extras  
 
-- 🧗 [Graduate Module 1](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-1)  
+- 🧗🔗 [Graduate Module 1](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-1)  
 
-- 🧗 [Graduate Module 2](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-2)  
+- 🧗🔗 [Graduate Module 2](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Graduate-Event-No-2)  
 
-- 🧗 [Chem Bio Grad Tour](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chem-Bio-Tour-and-Presentation)  
+- 🧗🧪 [Chem Bio Grad Tour](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Chem-Bio-Tour-and-Presentation)  
 
-- 🧗 [IET Process](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/IET-%E2%80%90-Info-&-Professional-Registration)  
+- 🧗📡 [IET Process](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/IET-%E2%80%90-Info-&-Professional-Registration)  
 - 🤖 [Robotics in Industry](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Opportunities-For-Robotics-(-Nov-2025-))  
 
 ---
@@ -60,7 +60,7 @@ Use the sections below to explore projects, training, and technical development.
 
 - 🐀🐀🐀 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures)  
 
-- [Heathers Heroes - Charity Work](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Heathers-Heroes-%E2%80%90-Charity-Fundraising)  
+- 💸[Heathers Heroes - Charity Work](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Heathers-Heroes-%E2%80%90-Charity-Fundraising)  
 
 
 
