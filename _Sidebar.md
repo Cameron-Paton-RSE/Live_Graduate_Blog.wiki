@@ -60,6 +60,10 @@ Use the sections below to explore projects, training, and technical development.
 
 - 🐀🐀🐀 [Bonus Rats](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Bonus-Rat-Pictures)  
 
+- [Heathers Heroes - Charity Work](https://github.com/Cameron-Paton-RSE/Live_Graduate_Blog/wiki/Heathers-Heroes-%E2%80%90-Charity-Fundraising)  
+
+
+
 ---
 
 <div align="center">
