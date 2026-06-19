@@ -120,19 +120,61 @@ What started as a focused visit to look at the **Poly System** turned into somet
 
 ## Week 3 — Poly SCADA Completion & RGF Assist *(upcoming)*
 
-### Planned work
+### What I did
+ 
+**Electrical hiccup**
+- Pump transistors fried due to an incorrect electrical drawing — flagged and raised as a SAF (Site Action Form)
 
-- [ ] Create Duty Control logic on the Poly Dosing Overview screen
-- [ ] Link SCADA screens to some dummy/test tags
-- [ ] Check and test my own work end-to-end
-- [ ] Continue assisting Richard Allan with RGF commissioning
-- [ ] Learn what's happening across the wider RGF scope
+**Poly SCADA development**
+- Created Duty Control logic on the Poly Dosing Overview screen
+- Linked SCADA screens to a number of dummy/test tags
+- Checked and tested my own work end-to-end before handover
+- Shadowed Cameron M to broaden my exposure.
+- Assisted Richard Allan and continued learning what was happening across the project
+- Completed telemetry checks, including BGEN and SW tie-in
+- Started ticking off sections of the FDS as they were verified
+- Tagged up SCADA alarms and trends
+- Worked with the commissioning guys to iron out minor process problems in the software
 
 ### What I'm hoping to learn
 
 > Connecting my SCADA screens to real (or realistic) tags for the first time will be the big step this week — moving from building a visual to building something functional. I'm also looking forward to understanding more about the full RGF scope beyond what I've directly worked on.
 
+### What I gained
+ 
+> This was the week things started to click. Getting my own SCADA work linked to dummy tags and tested end-to-end felt like real progress, and I became noticeably more confident contributing ideas and asking questions — including plenty of "dumb" ones, which turned out to be some of the most useful. I now understand the Poly process better than I do the RGFs, which says a lot about how much hands-on time builds understanding faster than observation alone. The fried transistors were also a good reminder that drawings aren't always right, and that's exactly why testing and verification on site matter.
 ---
+
+
+## Week 4 — Fine-Tuning, FDS Sign-Off & Final Checks
+ 
+### What I did
+ 
+**PLC & control refinements**
+- Carried out small PLC debugging tasks, including moving coils around
+- Added enable buttons to improve control functionality
+
+
+**Testing & verification**
+- Tested the system against the FDS document
+- Flew through the remaining FDS sections, signing off as I went
+- Carried out final visual checks on screens and panels
+- Took photos of completed SCADA screens for records
+- Checked control from both the HMI and SCADA to confirm consistency across interfaces
+
+
+
+
+### What I gained
+ 
+> By this point the work felt far more routine — a sign of how much had been learned since Week 1. Testing systematically against the FDS and being able to fly through it showed me how much smoother things go once you understand the process inside out. Checking control from both the HMI and SCADA side reinforced the importance of verifying consistency across every interface a system can be operated from, not just the one you built.
+ 
+
+
+
+
+
+
 
 ## Key Takeaways
 
@@ -143,9 +185,11 @@ What started as a focused visit to look at the **Poly System** turned into somet
 | 3 | A clear change log and snag list is essential when work on one unit needs repeating across others |
 | 4 | Network configuration (IP addressing) is a foundational step that everything else depends on |
 | 5 | SCADA screen design benefits from planning structure before building |
-
+| 6 | Electrical drawings can be wrong — always verify before relying on them |
+| 7 | Asking questions, even ones that feel basic, accelerates learning more than staying quiet |
+| 8 | Always check control from every interface (HMI and SCADA), not just the one you built |
+ 
 ---
-
 ## Systems & Tools Used
 
 | Tool / System | Purpose |
