@@ -107,6 +107,13 @@ What started as a focused visit to look at the **Poly System** turned into somet
 - Screens built and structured — not yet connected to live tags (using placeholder tags for now)
 - Identified modifications needed on the Poly HMI screens
 
+
+<img width="500" height="600" alt="Media (5)" src="https://github.com/user-attachments/assets/52b14d83-be53-4b9c-8530-da15895a6296" />
+
+<img width="500" height="600" alt="Media (9)" src="https://github.com/user-attachments/assets/49d79ee5-e3b7-4f9a-85f6-d443f16c81de" />
+
+
+
 **RGF commissioning — continued**
 - Continued RGF testing, nearly completing RGF2
 - Moved focus on to RGF5
@@ -118,12 +125,16 @@ What started as a focused visit to look at the **Poly System** turned into somet
 
 ---
 
-## Week 3 — Poly SCADA Completion & RGF Assist *(upcoming)*
+## Week 3 — Poly SCADA Completion + Poly Testing 
 
 ### What I did
  
 **Electrical hiccup**
 - Pump transistors fried due to an incorrect electrical drawing — flagged and raised as a SAF (Site Action Form)
+
+
+
+
 
 **Poly SCADA development**
 - Created Duty Control logic on the Poly Dosing Overview screen
@@ -135,6 +146,15 @@ What started as a focused visit to look at the **Poly System** turned into somet
 - Started ticking off sections of the FDS as they were verified
 - Tagged up SCADA alarms and trends
 - Worked with the commissioning guys to iron out minor process problems in the software
+
+
+
+
+<img width="400" height="300" alt="db6af5b5-0992-44d5-831c-df113c2b8f68" src="https://github.com/user-attachments/assets/f988d68e-685c-4fc4-822f-7afd3ad20ac0" />
+<img width="300" height="400" alt="df726bcb-27df-404d-9ccd-de3a4e7b941d" src="https://github.com/user-attachments/assets/b0036066-5b23-4b35-b2a2-6d01ace8fff9" />
+
+<img width="400" height="300" alt="ac546a24-cda8-4155-9282-af49824c15e5" src="https://github.com/user-attachments/assets/195d4d10-d9d1-4b01-858d-4a4ca9ca0909" />
+<img width="300" height="400" alt="b38a1829-357d-4118-b93b-c29c7ca6d45c" src="https://github.com/user-attachments/assets/9dcb864e-5c64-4e82-8c5e-90207a195aa8" />
 
 ### What I'm hoping to learn
 
@@ -164,6 +184,8 @@ What started as a focused visit to look at the **Poly System** turned into somet
 
 
 
+<img width="400" height="300" alt="656cbc18-f305-49c7-8237-25b3e5da831f" src="https://github.com/user-attachments/assets/f453f3c4-09ce-4736-853b-416d77312373" />
+<img width="400" height="300" alt="f095ed72-1353-4e09-8ea7-ce49d1475e07" src="https://github.com/user-attachments/assets/0d7e4533-cd47-46b5-8122-d6a722569df8" />
 
 ### What I gained
  
@@ -200,7 +222,36 @@ What started as a focused visit to look at the **Poly System** turned into somet
 | P&ID Diagrams | Process understanding and reference |
 | SharePoint | Software and document management |
 
+
+
 ---
+ 
+## Bonus — Life On Site: Staying at Peel Farm
+ 
+*A little side note from the placement — not all the learning happened in the panel room.*
+ 
+- Stayed at **Peel Farm** for the duration of the placement — remote, peaceful, and properly out in the countryside
+
+
+- Based in a **glamping pod with its own hot tub** — a great way to unwind after a long day on site
+
+<img width="200" height="300" alt="a1d81dd0-3220-46d8-92f8-4fbf99f6f679" src="https://github.com/user-attachments/assets/daa1e15b-a7ec-4d9c-a449-cb6820d6748d" />
+
+
+- Surrounded by farm animals, including **peacocks, goats, horses, and turkeys** wandering about
+
+
+
+- A genuinely different pace of life compared to home — quiet, scenic, and a nice contrast to the intensity of commissioning work
+
+
+> **💡 What I learned:** Accommodation can make or break a placement away from home. Staying somewhere relaxing and a bit different — with a hot tub to come back to and animals wandering about outside — made the early starts and long days on site much easier to deal with.
+ 
+---
+<img width="400" height="300" alt="98aae2f1-5f62-421d-954a-60189c79a2f1" src="https://github.com/user-attachments/assets/6b04c760-fec1-4dfc-affa-1ed1fb0fa183" />
+
+<img width="400" height="300" alt="072b23ae-a539-433e-a69c-85fadd521a5c" src="https://github.com/user-attachments/assets/e8753050-010c-4a2f-8885-30e06781a9de" />
+
 
 <div align="center">
 <em>This page is updated weekly throughout the Lintrathen placement.</em>
